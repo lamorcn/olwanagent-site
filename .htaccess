@@ -1,0 +1,51 @@
+# OLWAN Agent — LiteSpeed / Apache Configuration (Production)
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Canonical non-www host
+RewriteCond %{HTTP_HOST} ^www\.olwanagent\.com$ [NC]
+RewriteRule ^ https://olwanagent.com%{REQUEST_URI} [R=301,L]
+
+# Research fee checkout withdrawn until a live payment account exists (temporary redirect)
+RewriteRule ^research-payment(/.*)?$ https://olwanagent.com/pricing/ [R=302,L,NE]
+
+# Clean 404 page
+ErrorDocument 404 /404.html
+
+# Prevent directory listing
+Options -Indexes
+
+# Serve Markdown and plain text cleanly in browsers
+<IfModule mod_mime.c>
+  AddType "text/markdown; charset=UTF-8" .md
+  AddType "text/plain; charset=UTF-8" .txt
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Browser caching for immutable static assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 5 minutes"
+  ExpiresByType text/markdown "access plus 5 minutes"
+  ExpiresByType text/plain "access plus 5 minutes"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>

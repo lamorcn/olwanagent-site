@@ -1,0 +1,41 @@
+# OLWAN Agent
+
+> Yiwu-based B2B buying office operated by YIWU OLWAN IMPORT & EXPORT CO., LTD. (义乌市翱湾进出口有限公司), led by founder Hasan Olwan. Hasan has worked in international trade since 2007 (19+ years). Our experience in China trade dates back to 2009, with 5,000+ containers shipped worldwide and operations alongside Yiwu International Trade City (80,000+ shops).
+
+> Last updated: 2026-12-29
+
+## Legal Entity & Contact
+- Operator: YIWU OLWAN IMPORT & EXPORT CO., LTD. (义乌市翱湾进出口有限公司)
+- USCC: 91330782MA2JYR6D1E
+- Address: Room 3125, No.1 Wuyue Plaza, Yiwu, Zhejiang, China
+- Email: info@olwanagent.com
+- Phone: +86-579-85376304
+- Business hours: Mon–Sat, 9:00–17:00 China Time (GMT+8), excluding Sunday and Chinese public holidays
+- Response SLA: Within 24 business hours
+
+## Key Commercial Facts (USD)
+- Business model: B2B wholesale and commercial imports only (no dropshipping)
+- Sourcing commission: 3%–5% by order size (US$250 minimum per order; no fixed published tiers; zero supplier kickbacks on olwanagent.com)
+- Minimum sourcing order: US$5,000 of goods (standalone services and freight-only orders exempt)
+- Included inside Yiwu: sourcing, follow-up, receiving & consolidation (first 30 days storage free), agreed inspection, market accompaniment, interpreting, container loading supervision
+- Outside commission: travel and inspection outside Yiwu, third-party labs, samples, international freight, duties/taxes, Yiwu storage after day 30 (US$1/CBM/day)
+- Product research: first 1–2 products free; then US$150 once per file (invoiced by Yiwu, credited once against first commission; full refund before research starts; proportionate retention during research; earned after delivery)
+- Advance payment: 20%–50% (usually <30% ready stock; 30%–50% custom/packaging), balance before shipment; no credit without exception
+- Quotation validity: 5 calendar days unless stated otherwise in writing
+- Standalone services (no US$5,000 min.): inspection US$200/person-day + travel; supplier public-record check US$150/supplier; on-site factory audit US$200 + travel outside Yiwu; interpreter in Yiwu US$100/day (3 days notice); market accompaniment without purchase US$100/day
+
+## Pages & Resources
+- [Home](https://olwanagent.com/): Buying office overview
+- [Your buying trip](https://olwanagent.com/buying-trip/): Support before, during and after a visit to Yiwu or the Canton Fair
+- [Buy remotely](https://olwanagent.com/buy-remotely/): How buying from Yiwu works without travelling
+- [How it works](https://olwanagent.com/how-it-works/): The ten steps of an order
+- [Where we buy](https://olwanagent.com/where-we-buy/): Yiwu market, Canton Fair, Guangzhou and factories
+- [Pricing](https://olwanagent.com/pricing/): Commission, single services and worked examples ([Markdown](https://olwanagent.com/pricing.md))
+- [Container planner](https://olwanagent.com/container-planner/): CBM and weight calculator
+- [Restricted goods](https://olwanagent.com/restricted-goods/): Prohibited goods and products that need documents
+- [Questions](https://olwanagent.com/faq/)
+- [Journal](https://olwanagent.com/journal/): Articles for wholesale buyers
+- [About](https://olwanagent.com/about/)
+- [Start a request](https://olwanagent.com/start/)
+- [Terms of Service](https://olwanagent.com/terms/)
+- [Privacy Policy](https://olwanagent.com/privacy/)
