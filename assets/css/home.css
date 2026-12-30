@@ -50,3 +50,11 @@ input::-webkit-slider-thumb{appearance:none;width:42px;height:30px;background:va
 .h-jr img{width:100%;object-fit:cover}
 .home main .h-say,.home main .h-jr{padding-inline:var(--pad)}
 .home .h-fee label,.home .h-fee label b{color:#fff}
+.paint{position:absolute;z-index:3;right:max(calc(var(--pad) - 9px),(100vw - 1360px)/2 - 9px);top:88px;margin:0;padding:0;border:0;display:none;align-items:center}
+.live .paint{display:flex}.paint legend{float:left;padding:0;margin:0 8px 0 0;font:500 16px/1.2 Funnel,Arial,sans-serif;color:var(--ink)}
+.paint button{width:44px;height:44px;padding:9px;border:0;background:none;cursor:pointer;border-radius:50%}
+.paint i{display:block;width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 1px var(--ink)}.paint [aria-pressed=true] i{box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--ink)}
+.paint .blue{background:#1763ad}.paint .red{background:#b3261e}.paint .green{background:#1f6b4a}.paint .white{background:#f4f1e8}
+@media(max-aspect-ratio:95/100){.paint{top:auto;bottom:14px;right:auto;left:var(--pad)}}
+@media(min-aspect-ratio:95/100){.cap.tight p{max-width:20em}}
+@media(max-width:380px){.hero h1{font-size:44px}.hero .b{flex-wrap:nowrap;gap:8px}.hero .b .btn{padding:0 14px;font-size:16px}}
