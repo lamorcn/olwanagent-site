@@ -80,6 +80,7 @@
           data = await res.json().catch(() => ({}));
           if (!res.ok || !data.ok) throw new Error(data.error || "");
         }
+        if (!data.preview && !data.duplicate) window.olwanLead?.(path, method);
         $("#doneTitle").textContent = data.preview ? "Preview only: nothing was sent" : data.duplicate ? "We already have your request" : "We have your request";
         $("#doneText").textContent = (data.reference ? `Your reference is ${data.reference}. ` : "") + "Our Yiwu team will read it and reply within 24 business hours by " + (method === "email" ? "email." : "phone.");
         form.hidden = true; $("#done").hidden = false; $("#done").focus();

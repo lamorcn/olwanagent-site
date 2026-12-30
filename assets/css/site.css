@@ -225,3 +225,6 @@ textarea{resize:vertical}input:disabled{background:var(--mist)}::placeholder{col
 
 .top .btn{white-space:nowrap}
 @media(min-width:1121px) and (max-width:1280px){.nav ul{gap:16px}.nav a{font-size:15px}}
+.consent{position:fixed;z-index:40;inset:auto 0 0;background:var(--ink);color:#fff;display:flex;gap:12px 32px;align-items:center;justify-content:center;flex-wrap:wrap;padding:16px var(--pad) calc(16px + env(safe-area-inset-bottom))}
+.consent p{margin:0;color:#fff;font-size:16px;line-height:1.45;max-width:60ch}.consent a{color:#fff}.consent-b{display:flex;gap:10px}.consent .btn{background:#fff;color:var(--ink);min-width:110px}.consent .btn:hover{background:var(--gold)}
+#ga-choice{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
